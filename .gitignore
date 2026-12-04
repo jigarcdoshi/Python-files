@@ -1,0 +1,22 @@
+# Editor config (contains machine-specific paths and SFTP credentials)
+.vscode/
+
+# Python virtual environment
+Lib/
+Scripts/
+pyvenv.cfg
+
+# Generated files
+__pycache__/
+*.pyc
+node_modules/
+
+# Crash dumps
+*.stackdump
+
+# Local databases
+*.db
+
+# Environment / secrets
+.env
+.env.*

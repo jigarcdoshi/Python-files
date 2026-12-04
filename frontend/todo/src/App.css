@@ -1,0 +1,71 @@
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th,
+td {
+  border: 1px solid #ccc;
+  padding: 12px 16px;
+  text-align: left;
+}
+
+th {
+  background-color: #f3f4f6;
+  font-weight: 600;
+  color: #222;
+}
+
+tbody tr:hover {
+  background-color: #f9fafb;
+}
+
+.autocomplete {
+  position: relative;
+  width: min(100%, 360px);
+  margin-top: 16px;
+}
+
+.autocomplete input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 8px 10px;
+}
+
+.autocomplete-list {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  left: 0;
+  z-index: 1;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  background: white;
+  border: 1px solid #ccc;
+  box-shadow: 0 4px 8px rgb(0 0 0 / 12%);
+}
+
+.autocomplete-list li + li {
+  border-top: 1px solid #eee;
+}
+
+.autocomplete-list button {
+  width: 100%;
+  padding: 8px 10px;
+  border: 0;
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+}
+
+.autocomplete-list button:hover {
+  background: #f3f4f6;
+}
+
+.autocomplete-empty {
+  padding: 8px 10px;
+  color: #666;
+}

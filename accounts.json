@@ -1,0 +1,13 @@
+{
+  "accounts": [
+    {
+      "account_id": "ACC101",
+      "transactions": [
+        {"transaction_id": "T001", "amount": "500.50", "status": "SUCCESS"},
+        {"transaction_id": "T002", "amount": "100",    "status": "SUCCESS"},
+        {"transaction_id": "T003", "amount": "200",    "status": "SUCCESS"},
+        {"transaction_id": "T004", "amount": "300.25", "status": "SUCCESS"}
+      ]
+    }
+  ]
+} 
